@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd …">
+<plist version="1.0">
+<dict>
+<key>items</key>
+<array>
+<dict>
+<key>assets</key>
+<array>
+<dict>
+<key>kind</key>
+<string>software-package</string>
+<key>url</key>
+<string>https://release-assets.githubusercontent.com/github-production-release-asset/1065250886/ce91aa22-0bf0-48cd-b214-55e2765e8759?sp=r&sv=2018-11-09&sr=b&spr=https&se=2025-09-27T12%3A02%3A10Z&rscd=attachment%3B+filename%3DTwitter.ipa&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2025-09-27T11%3A01%3A49Z&ske=2025-09-27T12%3A02%3A10Z&sks=b&skv=2018-11-09&sig=%2FODcBp35hoDQlj66sQCA3CRcU%2B3nPzgGLHEeXpPvc1o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc1ODk3MjgyOCwibmJmIjoxNzU4OTcyNTI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.7533f8_4tReS8L7xN-wSYjyPCOU0FsPJK2kaEdfYx44&response-content-disposition=attachment%3B%20filename%3DTwitter.ipa&response-content-type=application%2Foctet-stream</string>
+</dict>
+</array>
+<key>metadata</key>
+<dict>
+<key>bundle-identifier</key>
+<string>com.atebits.Tweetie2</string>
+<key>bundle-version</key>
+<string>9.67</string>
+<key>kind</key>
+<string>software</string>
+<key>title</key>
+<string>Twitter</string>
+</dict>
+</dict>
+</array>
+</dict>
+</plist>
